@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1791987642710,
+      "tag": "0000_import_pubg_key_hub",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1791993277530,
+      "tag": "0001_split_public_catalog_policies",
+      "breakpoints": true
+    }
+  ]
+}
